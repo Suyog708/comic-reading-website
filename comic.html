@@ -1,217 +1,105 @@
+<!-- Home Page -->
 
-<!DOCTYPE html>
-<html>
-<head>
-    <title>My Comic Website</title>
+<div id="comicList">
 
-    <style>
-        body {
-            font-family: Arial;
-            margin: 20px;
-            background-color: #f5f5f5;
-        }
-
-        h1 {
-            text-align: center;
-        }
-
-        #comicList {
-            display: grid;
-            grid-template-columns: repeat(4, 1fr);
-            gap: 15px;
-        }
-
-        .comic {
-            background: white;
-            padding: 20px;
-            text-align: center;
-            border: 1px solid #ddd;
-            cursor: pointer;
-        }
-
-        .comic:hover {
-            background: #e8e8e8;
-        }
-
-        button {
-            padding: 10px;
-            margin: 5px;
-            cursor: pointer;
-        }
-
-        #comicDetails {
-            display: none;
-            background: white;
-            padding: 20px;
-        }
-
-        .chapter {
-            padding: 10px;
-            border-bottom: 1px solid #ddd;
-            cursor: pointer;
-        }
-
-        .chapter:hover {
-            background: #eee;
-        }
-    </style>
-</head>
-
-<body>
-
-    <h1>My Comic Website</h1>
-
-    <!-- All Comics -->
-    <div id="comicList"></div>
-
-    <!-- Comic Details -->
-    <div id="comicDetails">
-
-        <button onclick="goBack()">Back</button>
-
-        <h2 id="comicTitle"></h2>
-
-        <p id="comicSummary"></p>
-
-        <button onclick="readFirst()">Read First Chapter</button>
-
-        <button onclick="readLast()">Read Last Chapter</button>
-
-        <h3>Chapters</h3>
-
-        <div id="chapterList"></div>
-
-        <h3 id="chapterTitle"></h3>
-
-        <p id="chapterContent"></p>
-
+    <div class="comic" onclick="openComic(1)">
+        <img src="images/comic1.jpg" alt="Comic 1">
+        <h3>Comic 1</h3>
     </div>
 
-    <script>
+    <div class="comic" onclick="openComic(2)">
+        <img src="images/comic2.jpg" alt="Comic 2">
+        <h3>Comic 2</h3>
+    </div>
 
-        // Comic Data
-        let comics = [];
+    <div class="comic" onclick="openComic(3)">
+        <img src="images/comic3.jpg" alt="Comic 3">
+        <h3>Comic 3</h3>
+    </div>
 
-        for (let i = 1; i <= 20; i++) {
+    <div class="comic" onclick="openComic(4)">
+        <img src="images/comic4.jpg" alt="Comic 4">
+        <h3>Comic 4</h3>
+    </div>
 
-            comics.push({
-                id: i,
-                title: "Comic " + i,
-                summary: "This is the story of Comic " + i +
-                ". Follow the characters through their adventures.",
+    <div class="comic" onclick="openComic(5)">
+        <img src="images/comic5.jpg" alt="Comic 5">
+        <h3>Comic 5</h3>
+    </div>
 
-                chapters: [
-                    "Chapter 1",
-                    "Chapter 2",
-                    "Chapter 3",
-                    "Chapter 4",
-                    "Chapter 5"
-                ]
-            });
+    <div class="comic" onclick="openComic(6)">
+        <img src="images/comic6.jpg" alt="Comic 6">
+        <h3>Comic 6</h3>
+    </div>
 
-        }
+    <div class="comic" onclick="openComic(7)">
+        <img src="images/comic7.jpg" alt="Comic 7">
+        <h3>Comic 7</h3>
+    </div>
 
-        let selectedComic;
+    <div class="comic" onclick="openComic(8)">
+        <img src="images/comic8.jpg" alt="Comic 8">
+        <h3>Comic 8</h3>
+    </div>
 
-        // Display All Comics
-        function displayComics() {
+    <div class="comic" onclick="openComic(9)">
+        <img src="images/comic9.jpg" alt="Comic 9">
+        <h3>Comic 9</h3>
+    </div>
 
-            let comicList = document.getElementById("comicList");
+    <div class="comic" onclick="openComic(10)">
+        <img src="images/comic10.jpg" alt="Comic 10">
+        <h3>Comic 10</h3>
+    </div>
 
-            comicList.innerHTML = "";
+    <div class="comic" onclick="openComic(11)">
+        <img src="images/comic11.jpg" alt="Comic 11">
+        <h3>Comic 11</h3>
+    </div>
 
-            comics.forEach(comic => {
+    <div class="comic" onclick="openComic(12)">
+        <img src="images/comic12.jpg" alt="Comic 12">
+        <h3>Comic 12</h3>
+    </div>
 
-                comicList.innerHTML += `
-                    <div class="comic" onclick="openComic(${comic.id})">
-                        <h3>${comic.title}</h3>
-                        <p>Click to view comic</p>
-                    </div>
-                `;
+    <div class="comic" onclick="openComic(13)">
+        <img src="images/comic13.jpg" alt="Comic 13">
+        <h3>Comic 13</h3>
+    </div>
 
-            });
+    <div class="comic" onclick="openComic(14)">
+        <img src="images/comic14.jpg" alt="Comic 14">
+        <h3>Comic 14</h3>
+    </div>
 
-        }
+    <div class="comic" onclick="openComic(15)">
+        <img src="images/comic15.jpg" alt="Comic 15">
+        <h3>Comic 15</h3>
+    </div>
 
-        // Open Comic Details
-        function openComic(id) {
+    <div class="comic" onclick="openComic(16)">
+        <img src="images/comic16.jpg" alt="Comic 16">
+        <h3>Comic 16</h3>
+    </div>
 
-            selectedComic = comics[id - 1];
+    <div class="comic" onclick="openComic(17)">
+        <img src="images/comic17.jpg" alt="Comic 17">
+        <h3>Comic 17</h3>
+    </div>
 
-            document.getElementById("comicList").style.display = "none";
+    <div class="comic" onclick="openComic(18)">
+        <img src="images/comic18.jpg" alt="Comic 18">
+        <h3>Comic 18</h3>
+    </div>
 
-            document.getElementById("comicDetails").style.display = "block";
+    <div class="comic" onclick="openComic(19)">
+        <img src="images/comic19.jpg" alt="Comic 19">
+        <h3>Comic 19</h3>
+    </div>
 
-            document.getElementById("comicTitle").innerText =
-                selectedComic.title;
+    <div class="comic" onclick="openComic(20)">
+        <img src="images/comic20.jpg" alt="Comic 20">
+        <h3>Comic 20</h3>
+    </div>
 
-            document.getElementById("comicSummary").innerText =
-                selectedComic.summary;
-
-            showChapters();
-
-        }
-
-        // Display Chapters
-        function showChapters() {
-
-            let chapterList = document.getElementById("chapterList");
-
-            chapterList.innerHTML = "";
-
-            selectedComic.chapters.forEach((chapter, index) => {
-
-                chapterList.innerHTML += `
-                    <div class="chapter"
-                    onclick="readChapter(${index})">
-                        ${chapter}
-                    </div>
-                `;
-
-            });
-
-        }
-
-        // Read Selected Chapter
-        function readChapter(index) {
-
-            document.getElementById("chapterTitle").innerText =
-                selectedComic.chapters[index];
-
-            document.getElementById("chapterContent").innerText =
-                "Welcome to " + selectedComic.title +
-                " - " + selectedComic.chapters[index] +
-                ". Your comic story starts here.";
-
-        }
-
-        // Read First Chapter
-        function readFirst() {
-            readChapter(0);
-        }
-
-        // Read Last Chapter
-        function readLast() {
-
-            let last = selectedComic.chapters.length - 1;
-
-            readChapter(last);
-
-        }
-
-        // Back to Comic List
-        function goBack() {
-
-            document.getElementById("comicList").style.display = "grid";
-
-            document.getElementById("comicDetails").style.display = "none";
-
-        }
-
-        // Start Website
-        displayComics();
-
-    </script>
-
-</body>
-</html>
+</div>
